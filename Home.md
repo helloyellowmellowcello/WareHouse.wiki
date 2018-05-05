@@ -4,6 +4,10 @@ This is a summary compilation of all coding, UI/UX development on my capstone pr
 
 
 ## **Process Documenation**
+
+### Assessing WareHouse Usability & Design + Brainstorming User-stories
+[Part I Capstone Project](https://docs.google.com/document/d/1IryHDLe7App8oyxt27vHRCdCJTqSgWuts_g5Iofzfs8/edit?usp=sharing)
+
 ### furniture.html Original Re-design Layout
 The original re-design did not take into account "Patio" category which I had missed out.
 It was back to the drawing board and I had to do a reshuffle. 
